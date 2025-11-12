@@ -1,0 +1,9 @@
+title: Start
+---
+Hello, world!
+<<testFunction yahooo>>
+-> How are you?
+    I'm fine.
+-> Bye!
+    Goodbye.
+===
